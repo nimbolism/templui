@@ -204,10 +204,10 @@
       if (!container) return;
 
       let month =
-        parseInt(container.dataset.tuiCalendarCurrentMonth) ||
+        parseInt(container.dataset.tuiCalendarCurrentMonth) ??
         new Date().getMonth();
       let year =
-        parseInt(container.dataset.tuiCalendarCurrentYear) ||
+        parseInt(container.dataset.tuiCalendarCurrentYear) ??
         new Date().getFullYear();
 
       month--;
@@ -229,10 +229,10 @@
       if (!container) return;
 
       let month =
-        parseInt(container.dataset.tuiCalendarCurrentMonth) ||
+        parseInt(container.dataset.tuiCalendarCurrentMonth) ??
         new Date().getMonth();
       let year =
-        parseInt(container.dataset.tuiCalendarCurrentYear) ||
+        parseInt(container.dataset.tuiCalendarCurrentYear) ??
         new Date().getFullYear();
 
       month++;
@@ -254,10 +254,10 @@
 
       const day = parseInt(e.target.dataset.tuiCalendarDay);
       const month =
-        parseInt(container.dataset.tuiCalendarCurrentMonth) ||
+        parseInt(container.dataset.tuiCalendarCurrentMonth) ??
         new Date().getMonth();
       const year =
-        parseInt(container.dataset.tuiCalendarCurrentYear) ||
+        parseInt(container.dataset.tuiCalendarCurrentYear) ??
         new Date().getFullYear();
       const selectedDate = new Date(Date.UTC(year, month, day));
 
